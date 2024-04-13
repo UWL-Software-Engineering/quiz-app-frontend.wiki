@@ -11,7 +11,7 @@ Our release strategy is to deploy incrementally, enabling us to gather user feed
 ### Phase 1: Core Functionality
 - **Objective**: Establish basic functionalities including user registration and login.
 - **Duration**: 5 days
-- **Expected Release Date**: July 1, 2024
+- **Expected Release Date**: March 30th, 2024
 - **Features**:
   - User Registration (Must have)
   - User Login (Must have)
@@ -19,7 +19,7 @@ Our release strategy is to deploy incrementally, enabling us to gather user feed
 ### Phase 2: Quiz Engagement
 - **Objective**: Enhance the application with core quiz functionalities.
 - **Duration**: 5 days
-- **Expected Release Date**: October 1, 2024
+- **Expected Release Date**: April 5th, 2024
 - **Features**:
   - Quiz Participation (Should have)
   - Basic Quiz Management for Admins (Should have)
@@ -27,7 +27,7 @@ Our release strategy is to deploy incrementally, enabling us to gather user feed
 ### Phase 3: Advanced Features and Refinements
 - **Objective**: Implement advanced features and user feedback improvements.
 - **Duration**: 5 days
-- **Expected Release Date**: January 1, 2025
+- **Expected Release Date**: April 11th, 2025
 - **Features**:
   - Advanced User Management (Could have)
   - Enhanced Quiz Features like leaderboards, timed quizzes, etc. (Could have)
