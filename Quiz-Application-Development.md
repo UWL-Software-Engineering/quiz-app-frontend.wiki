@@ -2,7 +2,7 @@
 
 This document serves to detail the development process of a Quiz Application, outlining the key functionalities, Epics, User Stories, and their respective Acceptance Criteria. Our goal is to create an engaging, secure, and user-friendly application that allows users to register, login, and participate in quizzes.
 
-## Epics and User Stories
+## Epics, User Stories and Acceptance Criteria 
 
 | Epic                  | User Story                                                           | Acceptance Criteria                                             |
 |-----------------------|----------------------------------------------------------------------|-----------------------------------------------------------------|
