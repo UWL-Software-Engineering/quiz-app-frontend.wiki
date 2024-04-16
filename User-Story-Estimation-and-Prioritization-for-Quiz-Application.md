@@ -10,10 +10,10 @@ Below is a table integrating estimations and prioritizations for each user story
 
 | Epic                  | User Story                                                           | Story Points | Priority  |
 |-----------------------|----------------------------------------------------------------------|--------------|-----------|
-| **User Registration** | **US1:** As a new user, I want to register so that I can create a personal account. | M            | Must have |
-| **User Login**        | **US2:** As a registered user, I want to log in so that I can access my personal dashboard. | S            | Must have |
+| **User Registration** | **US1:** As a new user, I want to register so that I can create a personal account. | XL            | Must have |
+| **User Login**        | **US2:** As a registered user, I want to log in so that I can access my personal dashboard. | XL            | Must have |
 | **Quiz Participation**| **US3:** As a logged-in user, I want to participate in quizzes to test my knowledge. | L           | Should have |
-| **User Management**   | **US4:** As an admin, I want to manage user accounts so that I can ensure user data integrity. | XS            | Could have |
+| **User Management**   | **US4:** As an admin, I want to manage user accounts so that I can ensure user data integrity. | S            | Could have |
 
 ### Explanation:
 
